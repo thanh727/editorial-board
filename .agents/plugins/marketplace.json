@@ -1,0 +1,9 @@
+{
+  "name": "editorial-open-beta",
+  "plugins": [{
+    "name": "editorial-board",
+    "source": {"source": "local", "path": "./plugins/editorial-board"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
